@@ -1,0 +1,18 @@
+.DS_Store
+Thumbs.db
+db.json
+*.log
+node_modules/
+public/
+.deploy*/
+_multiconfig.yml
+# 忽略Hexo生成的静态文件（这个文件夹用hexo g生成，不用备份）
+/public/
+# 忽略Hexo的缓存文件
+/db.json
+# 忽略node_modules依赖包（新电脑可以用npm install重新安装，不用备份）
+/node_modules/
+# 忽略编辑器的缓存文件
+*.swp
+*.bak
+.DS_Store
